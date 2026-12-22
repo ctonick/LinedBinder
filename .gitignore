@@ -1,0 +1,21 @@
+# Never publish production material
+tests/private/
+*.pdf
+*.PDF
+library.json*
+library.lock
+LinedBinder-Report-*.zip
+*.log
+
+# Environment and build output
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.DS_Store
+
+# The public test paperwork (invented) is the one exception to *.pdf
+!tests/fixtures/pdf/
+!tests/fixtures/pdf/*.pdf

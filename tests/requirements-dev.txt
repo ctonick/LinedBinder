@@ -1,0 +1,4 @@
+# Only for regenerating the invented test paperwork (tests/fixtures/make_fixtures.py).
+# Not needed to run the app or the tests.
+reportlab>=4,<6
+Pillow>=10
